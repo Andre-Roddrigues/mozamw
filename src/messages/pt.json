@@ -1,0 +1,271 @@
+{
+  "brand": {
+    "name": "MOZ A.M.W",
+    "tagline": "Importação, Exportação e Comércio"
+  },
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "services": "Serviços",
+    "contact": "Contacto",
+    "quote": "Pedir Orçamento"
+  },
+  "about": {
+    "seoTitle": "Sobre a Moz AMW — A nossa história e missão",
+    "seoDescription": "Conheça a Moz AMW: uma empresa moçambicana líder em importação, exportação e comércio de viaturas, máquinas industriais, agrícolas, geradores e aluguer de viaturas em Maputo.",
+    "hero": {
+      "eyebrow": "Quem somos",
+      "title": "Construímos confiança através de soluções que movem Moçambique",
+      "subtitle": "Há mais de uma década a importar, distribuir e prestar serviço técnico de excelência a empresas, instituições e particulares em todo o país."
+    },
+    "story": {
+      "title": "A nossa história",
+      "p1": "A Moz AMW nasceu da visão de criar uma referência nacional no comércio especializado, capaz de combinar os melhores fornecedores internacionais com o conhecimento profundo do mercado moçambicano.",
+      "p2": "Ao longo dos anos consolidámos parcerias estratégicas, reforçámos a nossa capacidade logística e formámos uma equipa técnica multidisciplinar — sempre com o foco em entregar soluções completas, fiáveis e adaptadas a cada cliente."
+    },
+    "mission": {
+      "title": "Missão",
+      "text": "Fornecer soluções integradas em viaturas, equipamentos e energia, contribuindo para o crescimento sustentável dos nossos clientes e do país."
+    },
+    "vision": {
+      "title": "Visão",
+      "text": "Ser a empresa de referência em Moçambique no comércio, importação e exportação de equipamentos, reconhecida pela qualidade e confiança."
+    },
+    "values": {
+      "title": "Valores",
+      "items": [
+        { "title": "Integridade", "desc": "Agimos com transparência e ética em todas as relações comerciais." },
+        { "title": "Excelência", "desc": "Procuramos a perfeição em cada serviço, peça e entrega." },
+        { "title": "Compromisso", "desc": "Cumprimos prazos e mantemo-nos ao lado do cliente no longo prazo." },
+        { "title": "Inovação", "desc": "Adoptamos as melhores tecnologias e práticas internacionais." }
+      ]
+    },
+    "stats": [
+      { "value": "10+", "label": "Anos de experiência" },
+      { "value": "500+", "label": "Clientes atendidos" },
+      { "value": "20+", "label": "Parceiros internacionais" },
+      { "value": "100%", "label": "Compromisso com qualidade" }
+    ],
+    "cta": "Fale connosco"
+  },
+  "confirmation": {
+    "seoTitle": "Mensagem recebida — Moz AMW",
+    "seoDescription": "Obrigado pelo seu contacto. A nossa equipa irá responder em menos de 24 horas.",
+    "title": "Mensagem recebida com sucesso!",
+    "subtitle": "Obrigado por nos contactar. Um dos nossos consultores irá responder em menos de 24 horas úteis.",
+    "next": "Enquanto isso, pode:",
+    "actions": {
+      "services": "Explorar os nossos serviços",
+      "home": "Voltar ao início",
+      "call": "Ligar agora"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Líder em Maputo · Moçambique",
+      "title": "Soluções completas em viaturas, máquinas e equipamentos industriais",
+      "subtitle": "Compra, venda, importação e exportação de viaturas, camiões, equipamentos industriais e agrícolas, geradores elétricos e aluguer de viaturas, com a credibilidade que você precisa.",
+      "cta": "Falar com um Consultor",
+      "ctaSecondary": "Ver Serviços",
+      "stats": [
+        { "value": "10+", "label": "Anos de mercado" },
+        { "value": "500+", "label": "Clientes satisfeitos" },
+        { "value": "6", "label": "Áreas de actuação" },
+        { "value": "24/7", "label": "Suporte dedicado" }
+      ]
+    },
+    "about": {
+      "eyebrow": "Sobre nós",
+      "title": "Uma empresa sólida ao serviço do desenvolvimento de Moçambique",
+      "p1": "Somos uma referência nacional no comércio, importação e exportação de viaturas ligeiras e pesadas, equipamentos industriais e agrícolas, geradores elétricos e aluguer de viaturas. Atuamos com transparência, eficiência e um padrão técnico exigente.",
+      "p2": "Sediados em Maputo, oferecemos soluções integradas a empresas, instituições e particulares, garantindo qualidade certificada, prazos cumpridos e suporte dedicado em todas as fases do processo.",
+      "bullets": [
+        "Equipa técnica qualificada e experiente",
+        "Parcerias internacionais consolidadas",
+        "Logística e desalfandegamento ágeis",
+        "Garantia e assistência pós-venda"
+      ]
+    },
+    "services": {
+      "eyebrow": "O que fazemos",
+      "title": "Serviços pensados para impulsionar o seu negócio",
+      "subtitle": "Da importação de uma viatura ao fornecimento de equipamento industrial completo, somos o parceiro certo."
+    },
+    "advantages": {
+      "eyebrow": "Porquê escolher-nos",
+      "title": "Confiança que se constrói com resultados",
+      "items": [
+        { "title": "Credibilidade comprovada", "desc": "Anos de actuação no mercado moçambicano com centenas de clientes satisfeitos." },
+        { "title": "Catálogo abrangente", "desc": "Viaturas, camiões, máquinas industriais e agrícolas, geradores e aluguer." },
+        { "title": "Importação especializada", "desc": "Tratamos de toda a logística, desalfandegamento e legalização." },
+        { "title": "Suporte personalizado", "desc": "Consultoria técnica antes, durante e após a entrega do seu equipamento." }
+      ]
+    },
+    "analysis": {
+      "eyebrow": "Análise",
+      "title": "Visão estratégica do mercado",
+      "p1": "A nossa actuação é orientada por uma análise contínua do mercado, permitindo-nos identificar oportunidades, antecipar tendências e oferecer soluções ajustadas às necessidades dos nossos clientes.",
+      "p2": "Operamos num sector dinâmico, onde a procura por viaturas, equipamentos industriais e soluções energéticas tem vindo a crescer de forma significativa, impulsionada pelo desenvolvimento económico e pela necessidade de modernização dos diversos sectores.",
+      "points": [
+        { "title": "Diversificação sectorial", "desc": "Actuamos em múltiplos segmentos — automóvel, industrial, agrícola e energético — reduzindo riscos e aumentando oportunidades de negócio." },
+        { "title": "Alcance nacional e internacional", "desc": "Presença consolidada no mercado nacional e capacidade de actuação internacional através de importação e exportação." },
+        { "title": "Relações duradouras", "desc": "Foco em atendimento personalizado e soluções adaptadas, garantindo parcerias de longo prazo." }
+      ]
+    },
+    "team": {
+      "eyebrow": "Equipa",
+      "title": "Profissionais qualificados, dedicados ao seu sucesso",
+      "p1": "Contamos com uma equipa qualificada, dinâmica e orientada para a excelência, composta por profissionais com experiência nas áreas de comércio, logística, importação e exportação.",
+      "p2": "A nossa equipa trabalha de forma integrada, assegurando eficiência em cada etapa do processo, desde a identificação das necessidades do cliente até à entrega final do produto.",
+      "p3": "Com uma cultura baseada em desempenho, inovação e melhoria contínua, procuramos constantemente optimizar processos e entregar valor real, consolidando a nossa posição como um parceiro estratégico confiável e orientado para resultados."
+    },
+    "partner": {
+      "eyebrow": "Parceiro estratégico",
+      "title": "Soluções completas e integradas para o seu negócio",
+      "p1": "A nossa empresa posiciona-se como um parceiro estratégico, oferecendo soluções completas e integradas que abrangem desde o fornecimento de viaturas ligeiras e pesadas, até equipamentos industriais, máquinas agrícolas e geradores eléctricos.",
+      "p2": "Trabalhamos com uma rede de fornecedores nacionais e internacionais, o que nos permite garantir produtos de elevada qualidade, preços competitivos e prazos de entrega adequados.",
+      "p3": "Reafirmamos o nosso compromisso em fornecer soluções de qualidade, com profissionalismo e dedicação, posicionando-nos como um parceiro confiável para o sucesso do seu negócio.",
+      "goalsTitle": "Os nossos objectivos",
+      "goals": [
+        "Adoptar novas tecnologias e práticas que contribuam para a competitividade e sustentabilidade do negócio.",
+        "Oferecer produtos e serviços que atendam ou superem as expectativas dos clientes, promovendo relações duradouras."
+      ]
+    },
+    "ctaFinal": {
+      "title": "Pronto para o próximo passo?",
+      "subtitle": "Solicite o seu orçamento personalizado. Respondemos em menos de 24 horas.",
+      "cta": "Solicitar Orçamento"
+    }
+  },
+  "services": {
+    "title": "Os nossos serviços",
+    "subtitle": "Soluções completas em compra, venda, importação e exportação para empresas e particulares.",
+    "benefitsLabel": "Benefícios",
+    "applicationsLabel": "Aplicações práticas",
+    "items": [
+      {
+        "key": "viaturas",
+        "title": "Viaturas e Acessórios",
+        "short": "Compra, venda e importação de viaturas ligeiras com garantia e qualidade.",
+        "description": "Disponibilizamos uma vasta gama de viaturas ligeiras novas e seminovas, importadas directamente das melhores marcas mundiais. Garantimos inspecção técnica, documentação completa e fornecimento dos acessórios originais.",
+        "benefits": ["Stock variado de marcas premium", "Inspecção técnica detalhada", "Documentação e legalização completas", "Acessórios originais disponíveis"],
+        "applications": ["Frotas empresariais", "Uso pessoal e familiar", "Serviços de transporte", "Reposição de acessórios"]
+      },
+      {
+        "key": "camioes",
+        "title": "Camiões e Acessórios",
+        "short": "Camiões pesados para logística, construção e transporte de mercadorias.",
+        "description": "Importamos e comercializamos camiões de carga, basculantes e tractores rodoviários das principais marcas do mundo, com peças e acessórios originais para garantir longevidade e desempenho.",
+        "benefits": ["Modelos para todas as cargas", "Peças e acessórios originais", "Importação directa", "Assistência técnica especializada"],
+        "applications": ["Construção civil", "Logística e distribuição", "Mineração", "Agro-indústria"]
+      },
+      {
+        "key": "industrial",
+        "title": "Equipamentos e Máquinas Industriais",
+        "short": "Máquinas industriais e acessórios para fábricas, obras e operações pesadas.",
+        "description": "Fornecemos equipamento industrial pesado — escavadoras, empilhadoras, gruas, compressores e linhas de produção — com instalação, formação e manutenção.",
+        "benefits": ["Tecnologia certificada", "Instalação e formação incluídas", "Plano de manutenção", "Peças sobressalentes"],
+        "applications": ["Indústria e fabrico", "Construção pesada", "Portos e logística", "Mineração e energia"]
+      },
+      {
+        "key": "agricola",
+        "title": "Equipamentos e Máquinas Agrícolas",
+        "short": "Tractores, colheitadeiras e implementos para alta produtividade no campo.",
+        "description": "Soluções completas para o agronegócio: tractores, colheitadeiras, semeadoras, pulverizadores e implementos. Apoiamos pequenos produtores e grandes explorações agrícolas.",
+        "benefits": ["Marcas líderes mundiais", "Apoio técnico no terreno", "Peças disponíveis em stock", "Financiamento facilitado"],
+        "applications": ["Cultivo de cereais", "Horticultura intensiva", "Pecuária", "Agricultura familiar"]
+      },
+      {
+        "key": "geradores",
+        "title": "Venda de Geradores Eléctricos",
+        "short": "Geradores diesel e gasolina para residências, empresas e indústria.",
+        "description": "Fornecemos geradores eléctricos de várias potências, com instalação, transferência automática (ATS) e manutenção preventiva. Garantimos energia contínua para o seu negócio.",
+        "benefits": ["Vasta gama de potências", "Instalação chave-na-mão", "Manutenção preventiva", "Garantia estendida"],
+        "applications": ["Hospitais e clínicas", "Indústria e fábricas", "Hotelaria e comércio", "Residências e condomínios"]
+      },
+      {
+        "key": "aluguer",
+        "title": "Aluguer de Viaturas",
+        "short": "Frota moderna disponível para curta e longa duração, com ou sem motorista.",
+        "description": "Aluguer de viaturas ligeiras, SUVs e veículos utilitários para uso pessoal ou empresarial. Planos flexíveis, frota recente e seguro incluído.",
+        "benefits": ["Frota moderna e revista", "Planos diários, mensais e anuais", "Seguro e assistência incluídos", "Entrega no aeroporto"],
+        "applications": ["Viagens de negócio", "Turismo", "Empresas e missões", "Eventos"]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Entre em contacto",
+    "subtitle": "Estamos prontos para responder ao seu pedido. Preencha o formulário ou contacte-nos directamente.",
+    "form": {
+      "name": "Nome completo",
+      "email": "Email",
+      "phone": "Telefone",
+      "message": "Mensagem",
+      "messagePlaceholder": "Descreva o seu pedido ou interesse...",
+      "submit": "Enviar mensagem",
+      "success": "Mensagem enviada com sucesso! Entraremos em contacto em breve.",
+      "errorRequired": "Este campo é obrigatório",
+      "errorEmail": "Email inválido",
+      "errorMin": "Mínimo de caracteres não atingido"
+    },
+    "info": {
+      "title": "Informações de Contacto",
+      "address": "Endereço",
+      "addressValue": "Av. Acordos de Lusaka, Q 03, casa Nº09, Maputo, Moçambique",
+      "phones": "Telefones",
+      "email": "Email",
+      "hours": "Horário",
+      "hoursValue": "Seg–Sex: 08:00 – 17:00 · Sáb: 08:00 – 13:00"
+    },
+    "mapTitle": "A nossa localização"
+  },
+  "footer": {
+    "about": "Empresa especializada em compra, venda, importação e exportação de viaturas, camiões, equipamentos industriais e agrícolas, geradores eléctricos e aluguer de viaturas.",
+    "quickLinks": "Links rápidos",
+    "categories": "Categorias",
+    "contact": "Contacto",
+    "social": "Siga-nos",
+    "rights": "Todos os direitos reservados."
+  },
+  "whatsapp": {
+    "label": "Falar no WhatsApp",
+    "message": "Olá! Gostaria de mais informações sobre os vossos serviços."
+  },
+  "servicesSection": {
+    "eyebrow": "Nossos Serviços",
+    "title": "Soluções Completas para o Seu Negócio",
+    "subtitle": "Oferecemos produtos e equipamentos de alta qualidade com todos os acessórios originais",
+    "accessories": {
+      "title": "Acessórios e Equipamentos Complementares",
+      "items": "itens disponíveis",
+      "item": "Acessório",
+      "onRequest": "Sob consulta"
+    },
+    "aluguerTitle": "Serviço Especializado de Aluguer de Viaturas",
+    "aluguerSubtitle": "Frota moderna e diversificada para suas necessidades temporárias",
+    "aluguerCta": "Consultar Disponibilidade",
+    "cta": "Solicitar Orçamento",
+    "categories": {
+      "viaturas": {
+        "title": "VIATURAS E SEUS ACESSÓRIOS",
+        "description": "Oferecemos uma ampla gama de viaturas novas e seminovas, com todos os acessórios originais e garantia de fábrica."
+      },
+      "camioes": {
+        "title": "CAMIÕES E SEUS ACESSÓRIOS",
+        "description": "Soluções completas em transporte pesado, com caminhões de todas as capacidades e acessórios especializados."
+      },
+      "industrial": {
+        "title": "EQUIPAMENTOS E MÁQUINAS INDUSTRIAIS E SEUS ACESSÓRIOS",
+        "description": "Equipamentos industriais de última geração para aumentar sua produtividade, com todos os acessórios necessários."
+      },
+      "agricola": {
+        "title": "EQUIPAMENTOS E MÁQUINAS AGRÍCOLAS E SEUS ACESSÓRIOS",
+        "description": "Tecnologia agrícola avançada para maximizar sua produção, com acessórios especializados para cada cultura."
+      },
+      "geradores": {
+        "title": "VENDA DE GERADORES ELÉTRICOS E ALUGUER DE VIATURAS",
+        "description": "Soluções energéticas confiáveis e frota de viaturas disponível para aluguer de curta e longa duração."
+      }
+    }
+  }
+}

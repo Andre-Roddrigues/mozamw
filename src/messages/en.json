@@ -1,0 +1,273 @@
+{
+  "brand": {
+    "name": "MOZ A.M.W",
+    "tagline": "Import, Export & Trade"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "quote": "Request a Quote"
+  },
+  "about": {
+    "seoTitle": "About Lusaka Trade — Our story and mission",
+    "seoDescription": "Meet Lusaka Trade: a leading Mozambican company in import, export and trade of vehicles, industrial and agricultural machinery, generators and car rentals in Maputo.",
+    "hero": {
+      "eyebrow": "Who we are",
+      "title": "Building trust through solutions that move Mozambique",
+      "subtitle": "For over a decade importing, distributing and delivering technical excellence to businesses, institutions and individuals across the country."
+    },
+    "story": {
+      "title": "Our story",
+      "p1": "Lusaka Trade was born from the vision of becoming a national reference in specialized trade — combining the best international suppliers with deep knowledge of the Mozambican market.",
+      "p2": "Over the years we have built strategic partnerships, strengthened our logistics capacity and assembled a multidisciplinary technical team — always focused on delivering complete, reliable solutions tailored to each client."
+    },
+    "mission": {
+      "title": "Mission",
+      "text": "To deliver integrated solutions in vehicles, equipment and energy, contributing to the sustainable growth of our clients and the country."
+    },
+    "vision": {
+      "title": "Vision",
+      "text": "To be the reference company in Mozambique for trade, import and export of equipment, recognized for quality and trust."
+    },
+    "values": {
+      "title": "Values",
+      "items": [
+        { "title": "Integrity", "desc": "We act with transparency and ethics in every business relationship." },
+        { "title": "Excellence", "desc": "We pursue perfection in every service, part and delivery." },
+        { "title": "Commitment", "desc": "We honour deadlines and stand by our clients for the long run." },
+        { "title": "Innovation", "desc": "We adopt the best international technologies and practices." }
+      ]
+    },
+    "stats": [
+      { "value": "10+", "label": "Years of experience" },
+      { "value": "500+", "label": "Clients served" },
+      { "value": "20+", "label": "International partners" },
+      { "value": "100%", "label": "Commitment to quality" }
+    ],
+    "cta": "Talk to us"
+  },
+  "confirmation": {
+    "seoTitle": "Message received — Lusaka Trade",
+    "seoDescription": "Thank you for reaching out. Our team will get back to you in less than 24 hours.",
+    "title": "Message received successfully!",
+    "subtitle": "Thank you for contacting us. One of our consultants will respond within 24 business hours.",
+    "next": "In the meantime, you can:",
+    "actions": {
+      "services": "Explore our services",
+      "home": "Back to home",
+      "call": "Call now"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Leader in Maputo · Mozambique",
+      "title": "Complete solutions in vehicles, machinery and industrial equipment",
+      "subtitle": "Buying, selling, import and export of vehicles, trucks, industrial and agricultural equipment, electric generators and car rentals, with the credibility that you deserves.",
+      "cta": "Talk to a Consultant",
+      "ctaSecondary": "View Services",
+      "stats": [
+        { "value": "10+", "label": "Years in market" },
+        { "value": "500+", "label": "Happy clients" },
+        { "value": "6", "label": "Business areas" },
+        { "value": "24/7", "label": "Dedicated support" }
+      ]
+    },
+    "about": {
+      "eyebrow": "About us",
+      "title": "A solid company at the service of Mozambique's development",
+      "p1": "We are a national reference in the trade, import and export of light and heavy vehicles, industrial and agricultural equipment, electric generators and car rentals. We operate with transparency, efficiency and a demanding technical standard.",
+      "p2": "Headquartered in Maputo, we deliver integrated solutions to companies, institutions and individuals, ensuring certified quality, reliable delivery times and dedicated support throughout every stage of the process.",
+      "bullets": [
+        "Qualified and experienced technical team",
+        "Solid international partnerships",
+        "Fast logistics and customs clearance",
+        "Warranty and after-sales assistance"
+      ]
+    },
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Services designed to power your business",
+      "subtitle": "From importing a single vehicle to supplying complete industrial equipment, we are the right partner."
+    },
+    
+    "advantages": {
+      "eyebrow": "Why choose us",
+      "title": "Trust built through real results",
+      "items": [
+        { "title": "Proven credibility", "desc": "Years of activity in the Mozambican market with hundreds of satisfied clients." },
+        { "title": "Comprehensive catalog", "desc": "Vehicles, trucks, industrial and agricultural machinery, generators and rentals." },
+        { "title": "Specialized importation", "desc": "We handle the full logistics, customs clearance and legalization." },
+        { "title": "Personalized support", "desc": "Technical consultancy before, during and after the delivery of your equipment." }
+      ]
+    },
+    "analysis": {
+      "eyebrow": "Analysis",
+      "title": "Strategic market vision",
+      "p1": "Our work is guided by continuous market analysis, allowing us to identify opportunities, anticipate trends and deliver solutions tailored to our clients' needs.",
+      "p2": "We operate in a dynamic sector where demand for vehicles, industrial equipment and energy solutions has been growing significantly, driven by economic development and the need to modernize multiple industries.",
+      "points": [
+        { "title": "Sector diversification", "desc": "We operate across multiple segments — automotive, industrial, agricultural and energy — reducing risk and expanding business opportunities." },
+        { "title": "National and international reach", "desc": "Consolidated presence in the national market and international capability through import and export." },
+        { "title": "Long-lasting relationships", "desc": "Focus on personalized service and tailored solutions, building long-term partnerships." }
+      ]
+    },
+    "team": {
+      "eyebrow": "Team",
+      "title": "Qualified professionals, dedicated to your success",
+      "p1": "We have a qualified, dynamic team focused on excellence, made up of professionals with experience in trade, logistics, import and export.",
+      "p2": "Our team works in an integrated way, ensuring efficiency at every stage of the process — from identifying client needs to final delivery.",
+      "p3": "With a culture based on performance, innovation and continuous improvement, we constantly optimize processes and deliver real value, consolidating our position as a reliable, results-oriented strategic partner."
+    },
+    "partner": {
+      "eyebrow": "Strategic partner",
+      "title": "Complete and integrated solutions for your business",
+      "p1": "Our company positions itself as a strategic partner, offering complete and integrated solutions ranging from light and heavy vehicles to industrial equipment, agricultural machinery and electric generators.",
+      "p2": "We work with a network of national and international suppliers, allowing us to guarantee high-quality products, competitive prices and reliable delivery times.",
+      "p3": "We reaffirm our commitment to delivering quality solutions with professionalism and dedication, positioning ourselves as a reliable partner for your business success.",
+      "goalsTitle": "Our goals",
+      "goals": [
+        "Adopt new technologies and practices that contribute to the competitiveness and sustainability of the business.",
+        "Offer products and services that meet or exceed customer expectations, fostering long-lasting relationships."
+      ]
+    },
+    "ctaFinal": {
+      "title": "Ready for the next step?",
+      "subtitle": "Request your personalized quote. We respond in under 24 hours.",
+      "cta": "Request a Quote"
+    }
+  },
+  "services": {
+    "title": "Our services",
+    "subtitle": "Complete solutions in buying, selling, import and export for businesses and individuals.",
+    "benefitsLabel": "Benefits",
+    "applicationsLabel": "Practical applications",
+    "items": [
+      {
+        "key": "viaturas",
+        "title": "Vehicles & Accessories",
+        "short": "Buying, selling and import of light vehicles with warranty and quality.",
+        "description": "We offer a wide range of new and pre-owned light vehicles, imported directly from the world's leading brands. We guarantee technical inspection, full documentation and supply of original accessories.",
+        "benefits": ["Wide stock of premium brands", "Detailed technical inspection", "Full documentation and legalization", "Original accessories available"],
+        "applications": ["Corporate fleets", "Personal and family use", "Transport services", "Accessory replacement"]
+      },
+      {
+        "key": "camioes",
+        "title": "Trucks & Accessories",
+        "short": "Heavy trucks for logistics, construction and freight transportation.",
+        "description": "We import and trade cargo trucks, dump trucks and road tractors from the world's leading brands, with original parts and accessories to ensure longevity and performance.",
+        "benefits": ["Models for all loads", "Original parts and accessories", "Direct import", "Specialized technical assistance"],
+        "applications": ["Civil construction", "Logistics and distribution", "Mining", "Agro-industry"]
+      },
+      {
+        "key": "industrial",
+        "title": "Industrial Equipment & Machinery",
+        "short": "Industrial machinery and accessories for factories, sites and heavy operations.",
+        "description": "We supply heavy industrial equipment — excavators, forklifts, cranes, compressors and production lines — including installation, training and maintenance.",
+        "benefits": ["Certified technology", "Installation and training included", "Maintenance plan", "Spare parts"],
+        "applications": ["Manufacturing", "Heavy construction", "Ports and logistics", "Mining and energy"]
+      },
+      {
+        "key": "agricola",
+        "title": "Agricultural Equipment & Machinery",
+        "short": "Tractors, harvesters and implements for high field productivity.",
+        "description": "Complete solutions for agribusiness: tractors, harvesters, seeders, sprayers and implements. We support smallholders and large agricultural operations.",
+        "benefits": ["World-leading brands", "On-field technical support", "Parts in stock", "Easy financing"],
+        "applications": ["Cereal cultivation", "Intensive horticulture", "Livestock", "Family farming"]
+      },
+      {
+        "key": "geradores",
+        "title": "Electric Generators",
+        "short": "Diesel and gasoline generators for homes, businesses and industry.",
+        "description": "We supply electric generators of various capacities, with installation, automatic transfer switch (ATS) and preventive maintenance. Continuous power for your business.",
+        "benefits": ["Wide range of capacities", "Turnkey installation", "Preventive maintenance", "Extended warranty"],
+        "applications": ["Hospitals and clinics", "Industry and factories", "Hospitality and retail", "Homes and condos"]
+      },
+      {
+        "key": "aluguer",
+        "title": "Car Rentals",
+        "short": "Modern fleet available for short and long-term rentals, with or without driver.",
+        "description": "Rental of light vehicles, SUVs and utility vehicles for personal or business use. Flexible plans, modern fleet and insurance included.",
+        "benefits": ["Modern, inspected fleet", "Daily, monthly and yearly plans", "Insurance and assistance included", "Airport delivery"],
+        "applications": ["Business trips", "Tourism", "Companies and missions", "Events"]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get in touch",
+    "subtitle": "We are ready to respond to your request. Fill in the form or contact us directly.",
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "messagePlaceholder": "Describe your request or interest...",
+      "submit": "Send message",
+      "success": "Message sent successfully! We will contact you shortly.",
+      "errorRequired": "This field is required",
+      "errorEmail": "Invalid email",
+      "errorMin": "Minimum characters not reached"
+    },
+    "info": {
+      "title": "Contact Information",
+      "address": "Address",
+      "addressValue": "Av. Acordos de Lusaka, Q 03, house No. 09, Maputo, Mozambique",
+      "phones": "Phones",
+      "email": "Email",
+      "hours": "Hours",
+      "hoursValue": "Mon–Fri: 8:00 AM – 5:00 PM · Sat: 8:00 AM – 1:00 PM"
+    },
+    "mapTitle": "Our location"
+  },
+  "footer": {
+    "about": "Company specialized in buying, selling, import and export of vehicles, trucks, industrial and agricultural equipment, electric generators and car rentals.",
+    "quickLinks": "Quick links",
+    "categories": "Categories",
+    "contact": "Contact",
+    "social": "Follow us",
+    "rights": "All rights reserved."
+  },
+  "whatsapp": {
+    "label": "Chat on WhatsApp",
+    "message": "Hello! I would like more information about your services."
+  },
+
+  "servicesSection": {
+    "eyebrow": "Our Services",
+    "title": "Complete Solutions for Your Business",
+    "subtitle": "We offer high-quality products and equipment with all original accessories",
+    "accessories": {
+      "title": "Accessories and Complementary Equipment",
+      "items": "items available",
+      "item": "Accessory",
+      "onRequest": "Upon request"
+    },
+    "aluguerTitle": "Specialized Vehicle Rental Service",
+    "aluguerSubtitle": "Modern and diverse fleet for your temporary needs",
+    "aluguerCta": "Check Availability",
+    "cta": "Request Quote",
+    "categories": {
+      "viaturas": {
+        "title": "VEHICLES",
+        "description": "We offer a wide range of new and semi-new vehicles, with all original accessories and factory warranty."
+      },
+      "camioes": {
+        "title": "TRUCKS AND THEIR ACCESSORIES",
+        "description": "Complete heavy transport solutions, with trucks of all capacities and specialized accessories."
+      },
+      "industrial": {
+        "title": "INDUSTRIAL EQUIPMENT AND MACHINERY AND THEIR ACCESSORIES",
+        "description": "State-of-the-art industrial equipment to increase your productivity, with all necessary accessories."
+      },
+      "agricola": {
+        "title": "AGRICULTURAL EQUIPMENT AND MACHINERY AND THEIR ACCESSORIES",
+        "description": "Advanced agricultural technology to maximize your production, with specialized accessories for each crop."
+      },
+      "geradores": {
+        "title": "ELECTRIC GENERATORS SALES AND VEHICLE RENTAL",
+        "description": "Reliable energy solutions and vehicle fleet available for short and long term rental."
+      }
+    }
+  }
+}
