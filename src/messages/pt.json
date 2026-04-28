@@ -267,5 +267,35 @@
         "description": "Soluções energéticas confiáveis e frota de viaturas disponível para aluguer de curta e longa duração."
       }
     }
+  },
+    "calculator": {
+    "title": "Calculadora de Orçamento Rápido",
+    "subtitle": "Preencha os campos abaixo para uma estimativa personalizada",
+    "equipmentType": "Tipo de Equipamento",
+    "equipmentOptions": {
+      "vehicle": "Viatura",
+      "truck": "Camião",
+      "industrial": "Máquina Industrial",
+      "agricultural": "Máquina Agrícola",
+      "generator": "Gerador"
+    },
+    "quantity": "Quantidade",
+    "deliveryLocation": "Local de Entrega",
+    "locationOptions": {
+      "maputo": "Maputo",
+      "south": "Províncias do Sul (Gaza, Inhambane)",
+      "center": "Centro (Manica, Sofala, Tete, Zambézia)",
+      "north": "Norte (Nampula, Niassa, Cabo Delgado)"
+    },
+    "calculateButton": "Calcular Estimativa",
+    "estimatedPrice": "Estimativa de Preço",
+    "priceNote": "*Este é um valor estimado. O orçamento final será enviado por um consultor.",
+    "requestQuote": "Solicitar Orçamento Detalhado",
+    "total": "Total Estimado",
+    "currency": "MZN",
+    "fillAllFields": "Por favor, preencha todos os campos",
+    "basePrice": "Preço base do equipamento",
+    "deliveryCost": "Custo de entrega",
+    "contactMessage": "Olá! Gostaria de solicitar um orçamento detalhado com base na seguinte estimativa:"
   }
 }

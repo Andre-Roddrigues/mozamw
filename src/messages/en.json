@@ -269,5 +269,35 @@
         "description": "Reliable energy solutions and vehicle fleet available for short and long term rental."
       }
     }
+  },
+    "calculator": {
+    "title": "Quick Quote Calculator",
+    "subtitle": "Fill out the fields below for a personalized estimate",
+    "equipmentType": "Equipment Type",
+    "equipmentOptions": {
+      "vehicle": "Vehicle",
+      "truck": "Truck",
+      "industrial": "Industrial Machinery",
+      "agricultural": "Agricultural Machinery",
+      "generator": "Generator"
+    },
+    "quantity": "Quantity",
+    "deliveryLocation": "Delivery Location",
+    "locationOptions": {
+      "maputo": "Maputo",
+      "south": "Southern Provinces (Gaza, Inhambane)",
+      "center": "Center (Manica, Sofala, Tete, Zambézia)",
+      "north": "North (Nampula, Niassa, Cabo Delgado)"
+    },
+    "calculateButton": "Calculate Estimate",
+    "estimatedPrice": "Price Estimate",
+    "priceNote": "*This is an estimated value. Final quote will be sent by a consultant.",
+    "requestQuote": "Request Detailed Quote",
+    "total": "Estimated Total",
+    "currency": "MZN",
+    "fillAllFields": "Please fill out all fields",
+    "basePrice": "Equipment base price",
+    "deliveryCost": "Delivery cost",
+    "contactMessage": "Hello! I would like to request a detailed quote based on the following estimate:"
   }
 }

@@ -1,0 +1,78 @@
+ {
+  "pt":{
+  "title": "Dúvidas Frequentes",
+  "subtitle": "Respondemos às perguntas mais comuns sobre os nossos serviços",
+  "items": [
+    {
+      "question": "Como funciona o processo de importação de uma viatura?",
+      "answer": "O processo de importação é totalmente gerido pela nossa equipa. Inclui: seleção do veículo, negociação com fornecedores internacionais, transporte marítimo, desalfandegamento, legalização em Moçambique e inspeção final. Todo o processo leva em média 45-60 dias úteis. Acompanhamos cada etapa e mantemos o cliente informado."
+    },
+    {
+      "question": "Quais as formas de pagamento aceites?",
+      "answer": "Aceitamos múltiplas formas de pagamento: transferência bancária (nacional e internacional), crédito documentário para importações, depósito em conta, e para clientes empresariais podemos oferecer planos de pagamento personalizados. Não aceitamos pagamentos em numerário acima de valores regulamentados."
+    },
+    {
+      "question": "Oferecem garantia nos equipamentos e viaturas?",
+      "answer": "Sim, todos os nossos produtos têm garantia de fábrica que varia conforme o equipamento: Viaturas: 2 anos ou 50.000 km; Camiões: 1 ano ou 100.000 km; Máquinas industriais/agrícolas: 12 meses; Geradores: 24 meses. Além disso, oferecemos assistência técnica pós-venda e fornecimento de peças originais."
+    },
+    {
+      "question": "Fazem entrega em todo o território nacional?",
+      "answer": "Sim, entregamos em todo Moçambique. Temos parcerias com transportadoras confiáveis que garantem a segurança e integridade dos equipamentos durante o transporte. Os prazos de entrega variam conforme a localização: Maputo (2-3 dias), Províncias do Sul (3-5 dias), Centro (5-7 dias), Norte (7-10 dias)."
+    },
+    {
+      "question": "Como posso solicitar um orçamento personalizado?",
+      "answer": "Pode solicitar um orçamento de três formas: 1) Preenchendo o formulário na nossa página de Contacto; 2) Ligando para o nosso número +258 82 333 2000; 3) Enviando mensagem no WhatsApp. Um dos nossos consultores responderá em menos de 24 horas úteis com uma proposta detalhada."
+    },
+    {
+      "question": "Têm viaturas seminovas disponíveis?",
+      "answer": "Sim, temos um stock variado de viaturas seminovas rigorosamente inspecionadas. Todas passam por uma vistoria técnica completa (100+ pontos de verificação), têm histórico de manutenção verificado e oferecemos garantia de 6 meses. As viaturas seminovas são uma excelente opção custo-benefício."
+    },
+    {
+      "question": "Oferecem serviço de manutenção e assistência técnica?",
+      "answer": "Sim, dispomos de uma equipa técnica especializada que oferece: manutenção preventiva e corretiva, fornecimento de peças originais, assistência 24/7 para equipamentos críticos, revisões periódicas e treinamento para operadores. Atendemos tanto em nossa oficina quanto no local do cliente."
+    },
+    {
+      "question": "Como funciona o aluguer de viaturas?",
+      "answer": "Oferecemos aluguer flexível para curta e longa duração. Incluímos seguro automóvel, assistência 24h, manutenção preventiva e substituição em caso de avaria. Preços competitivos com descontos para alugueres mensais e anuais. A reserva pode ser feita com 48h de antecedência e entregamos no aeroporto ou no local desejado."
+    }
+  ]
+},
+"en": {
+  "title": "Frequently Asked Questions",
+  "subtitle": "Answers to common questions about our services",
+  "items": [
+    {
+      "question": "How does the vehicle import process work?",
+      "answer": "The import process is fully managed by our team. It includes: vehicle selection, negotiation with international suppliers, maritime transport, customs clearance, legalization in Mozambique, and final inspection. The entire process takes an average of 45-60 business days. We monitor every step and keep the customer informed."
+    },
+    {
+      "question": "What payment methods are accepted?",
+      "answer": "We accept multiple payment methods: bank transfer (national and international), documentary credit for imports, bank deposit, and for corporate clients we can offer personalized payment plans. We do not accept cash payments above regulated amounts."
+    },
+    {
+      "question": "Do you offer warranty on equipment and vehicles?",
+      "answer": "Yes, all our products come with a factory warranty that varies by equipment: Vehicles: 2 years or 50,000 km; Trucks: 1 year or 100,000 km; Industrial/Agricultural machinery: 12 months; Generators: 24 months. Additionally, we offer after-sales technical assistance and supply of original parts."
+    },
+    {
+      "question": "Do you deliver nationwide?",
+      "answer": "Yes, we deliver throughout Mozambique. We have partnerships with reliable carriers that ensure the safety and integrity of equipment during transport. Delivery times vary by location: Maputo (2-3 days), Southern Provinces (3-5 days), Central Region (5-7 days), Northern Region (7-10 days)."
+    },
+    {
+      "question": "How can I request a personalized quote?",
+      "answer": "You can request a quote in three ways: 1) Filling out the form on our Contact page; 2) Calling our number +258 82 333 2000; 3) Sending a WhatsApp message. One of our consultants will respond within 24 business hours with a detailed proposal."
+    },
+    {
+      "question": "Do you have semi-new vehicles available?",
+      "answer": "Yes, we have a varied stock of thoroughly inspected semi-new vehicles. All undergo a complete technical inspection (100+ checkpoints), have verified maintenance history, and we offer a 6-month warranty. Semi-new vehicles are an excellent cost-benefit option."
+    },
+    {
+      "question": "Do you offer maintenance and technical assistance?",
+      "answer": "Yes, we have a specialized technical team that offers: preventive and corrective maintenance, supply of original parts, 24/7 assistance for critical equipment, periodic reviews, and operator training. We serve both at our workshop and at the customer's location."
+    },
+    {
+      "question": "How does vehicle rental work?",
+      "answer": "We offer flexible short and long-term rentals. Includes auto insurance, 24h assistance, preventive maintenance, and replacement in case of breakdown. Competitive prices with discounts for monthly and annual rentals. Reservations can be made 48 hours in advance and we deliver at the airport or desired location."
+    }
+  ]
+}
+}

@@ -17,6 +17,8 @@ import imgAluguer from "@/assets/cat-aluguer.jpg";
 import teamPhoto from "@/assets/team-photo.png";
 import { SEO } from "@/lib/seo";
 import { ServicesSection } from "@/components/servicesAuxiliar";
+import { FAQSection } from "@/components/FAQSection";
+import { QuickCalculator } from "@/components/QuickCalculator";
 
 const serviceIcons: Record<string, React.ComponentType<any>> = {
   viaturas: Car,
@@ -498,6 +500,8 @@ const Index = () => {
           </motion.div>
         </div>
       </motion.section>
+      <FAQSection />
+      {/* <QuickCalculator /> */}
     </>
   );
 };
