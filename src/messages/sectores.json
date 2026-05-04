@@ -1,0 +1,100 @@
+{
+  "pt": {
+    "title": "Operamos em sectores dinâmicos",
+    "subtitle": "Somos uma referência nacional no comércio, importação e exportação de viaturas ligeiras e pesadas, equipamentos industriais e agrícolas, geradores elétricos e aluguer de viaturas. Atuamos com transparência, eficiência e um padrão técnico exigente.",
+    "description": "Oferecemos soluções integradas a empresas, instituições e particulares, garantindo qualidade certificada, prazos cumpridos e suporte dedicado em todas as fases do processo.",
+    "sectors": [
+      {
+        "id": "empresas",
+        "title": "Empresas",
+        "icon": "Building2",
+        "description": "Soluções empresariais completas para frotas, equipamentos industriais e energia. Atendemos desde pequenas empresas até grandes corporações com condições especiais e suporte dedicado.",
+        "features": [
+          "Condições comerciais exclusivas",
+          "Manutenção programada prioritária",
+          "Treinamento de equipas",
+          "Planos de pagamento flexíveis",
+          "Suporte técnico 24/7"
+        ],
+        "image": "/imagens/sector-privado.jpg"
+      },
+      {
+        "id": "instituicoes",
+        "title": "Instituições Públicas",
+        "icon": "Landmark",
+        "description": "Parceiros de confiança para o sector público, garantindo transparência, conformidade legal e excelência na execução de projetos institucionais.",
+        "features": [
+          "Processos licitatórios transparentes",
+          "Cumprimento rigoroso de prazos",
+          "Garantia estendida",
+          "Documentação fiscal completa",
+          "Entregas programadas"
+        ],
+        "image": "/imagens/sector-publico.jpg"
+      },
+      {
+        "id": "particulares",
+        "title": "Particulares",
+        "icon": "Users",
+        "description": "Atendimento personalizado para indivíduos e famílias que buscam qualidade, segurança e confiança na aquisição de viaturas, equipamentos e geradores.",
+        "features": [
+          "Atendimento consultivo personalizado",
+          "Financiamento facilitado",
+          "Garantia total dos produtos",
+          "Entrega no local desejado",
+          "Suporte pós-venda dedicado"
+        ],
+        "image": "/imagens/sector-particular.jpg"
+      }
+    ]
+  },
+  "en": {
+    "title": "We operate in dynamic sectors.",
+    "subtitle": "We are a national reference in the trade, import and export of light and heavy vehicles, industrial and agricultural equipment, electric generators and vehicle rental. We operate with transparency, efficiency and demanding technical standards.",
+    "description": "We offer integrated solutions to companies, institutions and individuals, guaranteeing certified quality, deadlines met and dedicated support at all stages of the process.",
+    "sectors": [
+      {
+        "id": "empresas",
+        "title": "Companies",
+        "icon": "Building2",
+        "description": "Complete business solutions for fleets, industrial equipment and energy. We serve from small businesses to large corporations with special conditions and dedicated support.",
+        "features": [
+          "Exclusive commercial conditions",
+          "Priority scheduled maintenance",
+          "Team training",
+          "Flexible payment plans",
+          "24/7 technical support"
+        ],
+        "image": "/imagens/sector-privado.jpg"
+      },
+      {
+        "id": "instituicoes",
+        "title": "Public Institutions",
+        "icon": "Landmark",
+        "description": "Trusted partners for the public sector, ensuring transparency, legal compliance and excellence in institutional project execution.",
+        "features": [
+          "Transparent bidding processes",
+          "Strict deadline compliance",
+          "Extended warranty",
+          "Complete fiscal documentation",
+          "Scheduled deliveries"
+        ],
+        "image": "/imagens/sector-publico.jpg"
+      },
+      {
+        "id": "particulares",
+        "title": "Individuals",
+        "icon": "Users",
+        "description": "Personalized service for individuals and families seeking quality, safety and trust in acquiring vehicles, equipment and generators.",
+        "features": [
+          "Personalized consultative service",
+          "Easy financing",
+          "Full product warranty",
+          "Delivery at desired location",
+          "Dedicated after-sales support"
+        ],
+        "image": "/imagens/sector-particular.jpg"
+      }
+    ]
+  }
+}

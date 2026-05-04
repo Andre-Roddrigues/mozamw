@@ -19,6 +19,7 @@ import { SEO } from "@/lib/seo";
 import { ServicesSection } from "@/components/servicesAuxiliar";
 import { FAQSection } from "@/components/FAQSection";
 import { QuickCalculator } from "@/components/QuickCalculator";
+import { SectorsSection } from "@/components/SectorsSection";
 
 const serviceIcons: Record<string, React.ComponentType<any>> = {
   viaturas: Car,
@@ -350,7 +351,8 @@ const Index = () => {
           </motion.div>
         </div>
       </motion.section>
-
+      {/* Sectores Abrangidos pelos nossos Servicos */}
+            <SectorsSection />
       {/* TEAM - Com foto no lado esquerdo */}
       <motion.section 
         initial="hidden"
