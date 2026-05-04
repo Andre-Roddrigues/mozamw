@@ -83,7 +83,7 @@ export const Footer = () => {
               </div>
             </li>
             <li className="flex gap-3"><Mail className="h-4 w-4 mt-0.5 text-brand-light shrink-0" />
-              <a href="mailto:geral@lusakatrade.co.mz" className="hover:text-brand-light">geral@lusakatrade.co.mz</a>
+              <a href="mailto:geral@mozamw.co.mz" className="hover:text-brand-light">geral@mozamw.co.mz</a>
             </li>
           </ul>
         </div>
