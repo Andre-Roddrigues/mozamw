@@ -12,7 +12,7 @@ export const Footer = () => {
         <div>
           <div className="flex items-center gap-3 mb-4">
             <div className="h-11 w-11 rounded-xl bg-white/10 backdrop-blur grid place-items-center font-display font-extrabold">
-              LT
+              MM
             </div>
             <div>
               <div className="font-display font-bold">{t<string>("brand.name")}</div>
